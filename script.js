@@ -15,16 +15,27 @@ nav.querySelectorAll("a").forEach((link) => {
 // Formulário de agendamento: monta a mensagem e abre o WhatsApp
 const form = document.getElementById("formAgendamento");
 const note = document.getElementById("formNote");
+const dataInput = document.getElementById("data");
+
+// Não permite escolher data passada: o mínimo é hoje.
+const hoje = new Date();
+const hojeISO = `${hoje.getFullYear()}-${String(hoje.getMonth() + 1).padStart(2, "0")}-${String(hoje.getDate()).padStart(2, "0")}`;
+dataInput.min = hojeISO;
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
 
   const nome = document.getElementById("nome").value.trim();
   const especialidade = document.getElementById("especialidade").value;
-  const data = document.getElementById("data").value;
+  const data = dataInput.value;
 
   if (!nome || !especialidade || !data) {
     note.textContent = "Preencha nome, especialidade e data para continuar.";
+    return;
+  }
+
+  if (data < hojeISO) {
+    note.textContent = "Escolha uma data de hoje em diante para agendar.";
     return;
   }
 
