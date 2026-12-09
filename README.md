@@ -1,4 +1,8 @@
 # Landing Page — Clínica Vida Plena
+> **Demonstração ao vivo:** [https://jacielefreitas63-tech.github.io/-landing-page-clinica-medica-/](https://jacielefreitas63-tech.github.io/-landing-page-clinica-medica-/)
+>
+> ![Print do projeto](screenshot.svg)
+
 
 > **Projeto fictício de portfólio.** A Clínica Vida Plena não existe: nomes, depoimentos, estatísticas, endereço e número de WhatsApp são ilustrativos, criados apenas para demonstrar a página.
 
