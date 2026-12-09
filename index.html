@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Vida Plena — Cuidado completo para você e sua família</title>
+  <meta name="description" content="Clínica Vida Plena: consultas em clínica geral, pediatria, ginecologia e cardiologia. Agende pelo WhatsApp, atendimento humanizado e estrutura moderna.">
+  <meta property="og:title" content="Clínica Vida Plena — Cuidado completo para você e sua família">
+  <meta property="og:description" content="Agende sua consulta pelo WhatsApp. Atendimento humanizado, equipe experiente e estrutura moderna.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="#topo" aria-label="Clínica Vida Plena — início">
+        <span class="logo-mark" aria-hidden="true">✚</span>
+        Clínica <strong>Vida Plena</strong>
+      </a>
+      <nav class="nav" id="nav" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <a class="btn btn-primary header-cta" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20na%20Cl%C3%ADnica%20Vida%20Plena." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Clínica geral • Pediatria • Ginecologia • Cardiologia</p>
+          <h1>Cuidado completo para você e sua família, em um só lugar.</h1>
+          <p class="lead">Consultas com hora marcada, atendimento humanizado e uma equipe que escuta de verdade. Agende em menos de 1 minuto pelo WhatsApp.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20na%20Cl%C3%ADnica%20Vida%20Plena." target="_blank" rel="noopener">Agendar consulta</a>
+            <a class="btn btn-outline" href="#servicos">Ver serviços</a>
+          </div>
+          <ul class="hero-trust">
+            <li><strong>+12 mil</strong> atendimentos</li>
+            <li><strong>4,9/5</strong> avaliação dos pacientes</li>
+            <li><strong>Seg–Sáb</strong> 8h às 19h</li>
+          </ul>
+        </div>
+        <div class="hero-card" aria-label="Agendamento rápido">
+          <h2>Agende sua consulta</h2>
+          <p>Preencha e receba a confirmação no WhatsApp.</p>
+          <form id="formAgendamento">
+            <label for="nome">Nome completo</label>
+            <input id="nome" name="nome" type="text" placeholder="Seu nome" required>
+            <label for="especialidade">Especialidade</label>
+            <select id="especialidade" name="especialidade" required>
+              <option value="" disabled selected>Escolha uma especialidade</option>
+              <option>Clínica Geral</option>
+              <option>Pediatria</option>
+              <option>Ginecologia</option>
+              <option>Cardiologia</option>
+            </select>
+            <label for="data">Data preferida</label>
+            <input id="data" name="data" type="date" required>
+            <button class="btn btn-primary btn-block" type="submit">Enviar pelo WhatsApp</button>
+            <p class="form-note" id="formNote" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicos">
+      <div class="container">
+        <p class="eyebrow">Nossos serviços</p>
+        <h2>O que a clínica oferece</h2>
+        <p class="section-sub">Atendimento para todas as fases da vida, com exames e acompanhamento contínuo.</p>
+        <div class="cards">
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🩺</span>
+            <h3>Clínica Geral</h3>
+            <p>Check-up, prevenção e acompanhamento de doenças crônicas, com encaminhamento quando necessário.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">👶</span>
+            <h3>Pediatria</h3>
+            <p>Acompanhamento do crescimento, vacinas e cuidado com as crianças em todas as fases.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🌸</span>
+            <h3>Ginecologia</h3>
+            <p>Saúde da mulher, prevenção, pré-natal e exames de rotina com acolhimento.</p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">❤️</span>
+            <h3>Cardiologia</h3>
+            <p>Avaliação do coração, controle da pressão e prevenção de doenças cardiovasculares.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sobre">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Sobre a clínica</p>
+          <h2>Uma equipe que cuida de pessoas, não só de exames.</h2>
+          <p>Na Clínica Vida Plena, cada consulta começa com escuta. Explicamos cada passo do atendimento em linguagem simples, sem pressa, para você sair da consulta entendendo o que fazer.</p>
+          <ul class="check-list">
+            <li>Consultas com hora marcada, sem longas esperas</li>
+            <li>Prontuário organizado e histórico acompanhado</li>
+            <li>Convênios e valores particulares com transparência</li>
+            <li>Estrutura acessível e ambiente acolhedor</li>
+          </ul>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>15+</strong><span>anos de experiência</span></div>
+          <div class="stat"><strong>8</strong><span>médicos especialistas</span></div>
+          <div class="stat"><strong>12 mil+</strong><span>pacientes atendidos</span></div>
+          <div class="stat"><strong>4,9/5</strong><span>avaliação média</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="equipe">
+      <div class="container">
+        <p class="eyebrow">Nossa equipe</p>
+        <h2>Quem vai cuidar de você</h2>
+        <div class="cards">
+          <article class="card team">
+            <div class="avatar" aria-hidden="true">DR</div>
+            <h3>Dra. Ana Ribeiro</h3>
+            <p class="role">Clínica Geral • CRM-SP 123456</p>
+            <p>15 anos de experiência em medicina preventiva e acompanhamento familiar.</p>
+          </article>
+          <article class="card team">
+            <div class="avatar" aria-hidden="true">DR</div>
+            <h3>Dr. Carlos Mendes</h3>
+            <p class="role">Cardiologia • CRM-SP 234567</p>
+            <p>Especialista em prevenção cardiovascular e controle da pressão arterial.</p>
+          </article>
+          <article class="card team">
+            <div class="avatar" aria-hidden="true">DRA</div>
+            <h3>Dra. Beatriz Lima</h3>
+            <p class="role">Pediatria • CRM-SP 345678</p>
+            <p>Cuidado com crianças e adolescentes, do nascimento à adolescência.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="depoimentos">
+      <div class="container">
+        <p class="eyebrow">Depoimentos</p>
+        <h2>O que os pacientes dizem</h2>
+        <div class="cards">
+          <blockquote class="card quote">
+            <p>“Fui muito bem atendida, sem pressa. A médica explicou tudo com calma e saí da consulta tranquila.”</p>
+            <footer>— Mariana S., paciente de Clínica Geral</footer>
+          </blockquote>
+          <blockquote class="card quote">
+            <p>“Agendei pelo WhatsApp em 2 minutos. Cheguei e fui atendida no horário marcado.”</p>
+            <footer>— João P., paciente de Cardiologia</footer>
+          </blockquote>
+          <blockquote class="card quote">
+            <p>“Levo meus filhos aqui desde bebês. A pediatra conhece cada um pelo nome.”</p>
+            <footer>— Fernanda L., mãe de dois pacientes</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <p class="eyebrow">Dúvidas frequentes</p>
+        <h2>Perguntas frequentes</h2>
+        <details>
+          <summary>Preciso de encaminhamento para agendar?</summary>
+          <p>Não. Você pode agendar direto pelo WhatsApp, sem encaminhamento.</p>
+        </details>
+        <details>
+          <summary>Vocês atendem convênios?</summary>
+          <p>Sim, atendemos os principais convênios e também valores particulares. Pergunte no WhatsApp antes de agendar.</p>
+        </details>
+        <details>
+          <summary>Posso remarcar minha consulta?</summary>
+          <p>Sim, com até 24 horas de antecedência, sem custo, pelo WhatsApp.</p>
+        </details>
+        <details>
+          <summary>O que levar na primeira consulta?</summary>
+          <p>Documento com foto, carteirinha do convênio (se tiver) e exames anteriores, se houver.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta-final">
+      <div class="container">
+        <h2>Pronto para cuidar da sua saúde?</h2>
+        <p>Agende sua consulta agora pelo WhatsApp. Respondemos em horário comercial.</p>
+        <a class="btn btn-light" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20na%20Cl%C3%ADnica%20Vida%20Plena." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <p class="cta-address">Rua das Flores, 123 — Centro, São Paulo/SP • Seg–Sáb, 8h às 19h</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Clínica Vida Plena</strong> — Projeto de portfólio. Clínica fictícia, criada para demonstração.</p>
+      <p>Feito com HTML, CSS e JavaScript — sem frameworks.</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20agendar%20uma%20consulta%20na%20Cl%C3%ADnica%20Vida%20Plena." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
